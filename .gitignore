@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+# 고객 정보: 절대 커밋하지 않는다
+regress/
+cases.json
+*.tsv
+clients/
+private/
+__pycache__/

@@ -1,0 +1,14 @@
+{
+  "name": "sinbisaju",
+  "version": "1.0.0",
+  "description": "신비사주 — 일반 사주 웹 서비스와 공통 명식 엔진",
+  "main": "engine/engine.js",
+  "scripts": {
+    "test": "node engine/test.js",
+    "regress": "node engine/regress.js"
+  },
+  "dependencies": {
+    "manseryeok": "^2.0.0"
+  },
+  "private": true
+}
