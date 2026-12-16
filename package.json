@@ -4,11 +4,17 @@
   "description": "신비사주 — 일반 사주 웹 서비스와 공통 명식 엔진",
   "main": "engine/engine.js",
   "scripts": {
-    "test": "node engine/test.js",
+    "test": "node engine/test.js && node engine/test-v02.js",
+    "test:v02": "node engine/test-v02.js",
+    "build:free": "esbuild engine/browser/free-ticket-entry.js --bundle --platform=browser --format=iife --minify --outfile=site/assets/free-ticket.js",
+    "dry": "node engine/run.js captain engine/samples/virtual_1.json --dry --no-pdf",
     "regress": "node engine/regress.js"
   },
   "dependencies": {
     "manseryeok": "^2.0.0"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
 }

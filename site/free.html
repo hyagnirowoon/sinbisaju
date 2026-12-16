@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>신비사주 무료 승선권</title>
+<meta name="description" content="생년월일시로 무료 승선권을 받아 보세요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="preview-bar">미리보기 · 비공개 · 결제와 정보 저장은 아직 열리지 않았어요</div>
+<header class="wrap site-head">
+  <a class="brand" href="index.html"><span class="brand-ko">신비사주</span><span class="brand-en">SINBISAJU</span></a>
+  <nav class="site-nav" aria-label="주 메뉴">
+    <a href="index.html#cabins">객실</a>
+    <a href="free.html">무료 승선권</a>
+    <a href="faq.html">자주 묻는 질문</a>
+  </nav>
+</header>
+<main>
+
+<article class="narrow">
+  <header class="room-head">
+    <div class="cabin-room">무료 승선권</div>
+    <h1>생년월일시로 승선권을 받아 보세요</h1>
+    <p class="room-first">내 오방 돛 다섯 장 중 어느 돛이 펼쳐져 있고, 어느 돛을 채우면 좋은지 한 장으로 알려 드려요.</p>
+    <p class="hint">입력한 정보는 이 기기 안에서만 계산해요. 저장하지도, 어디로 보내지도 않아요. 이메일도 받지 않아요.</p>
+  </header>
+  <form class="form" id="ticket-form" novalidate>
+    <fieldset>
+      <legend>나의 승선 정보</legend>
+      <div class="field"><label for="name">승선권에 쓸 호칭 (선택)</label><input type="text" id="name" name="name" maxlength="10" autocomplete="nickname" placeholder="예: 하늘"></div>
+      <div class="field"><label for="birth-date">생년월일</label><input type="date" id="birth-date" name="date" required min="1920-01-01" max="2026-12-31"></div>
+      <div class="field"><span class="label">달력</span><div class="row"><label><input type="radio" name="cal" value="solar" checked> 양력</label><label><input type="radio" name="cal" value="lunar"> 음력</label><label><input type="radio" name="cal" value="leap"> 음력(윤달)</label></div></div>
+      <div class="field"><label for="time">태어난 시간</label><div class="row"><input type="time" id="time" name="time"><label><input type="checkbox" id="time-unknown"> 모름</label></div><span class="hint">모르면 '모름'을 고르세요. 태어난 시간을 뺀 여섯 글자로 그려요.</span></div>
+      <div class="field"><span class="label">성별</span><div class="row"><label><input type="radio" name="sex" value="f" required> 여성</label><label><input type="radio" name="sex" value="m"> 남성</label></div></div>
+      <div class="checks"><label><input type="checkbox" id="free-age"> <span>만 14세 이상입니다</span></label></div>
+    </fieldset>
+    <button type="submit" class="btn btn-primary">무료 승선권 받기</button>
+    <p class="status-msg" id="ticket-msg" role="status" hidden></p>
+  </form>
+
+  <section id="ticket-result" class="block" hidden aria-live="polite">
+    <h2>나의 승선권</h2>
+    <canvas id="ticket-card" width="1080" height="1920" role="img" aria-label="원국 네 기둥과 오방 돛 다섯 장이 그려진 승선권 카드" style="width:min(360px,100%);height:auto;margin-top:14px;border-radius:6px;box-shadow:0 4px 18px rgba(23,32,43,.12)"></canvas>
+    <div id="ticket-lines" class="voice"></div>
+    <p class="hint" id="ticket-note"></p>
+    <div class="hero-actions"><button type="button" class="btn btn-ghost" id="ticket-save">승선권 이미지 저장하기</button></div>
+    <p class="hint">인스타그램 스토리 크기(세로)로 저장돼요.</p>
+
+    <div class="block">
+      <h2>네 객실에서 더 읽을 수 있어요</h2>
+      <ul class="cabins">
+        <li class="cabin"><span class="cabin-mark" aria-hidden="true">🔒</span><div><div class="cabin-room">조타실 · 구름도사</div><h3>평생 사주 19장</h3><p>기질·재능·연애·돈·10년 항로</p></div><a class="cabin-link" href="room-captain.html">객실 보기 →</a></li>
+        <li class="cabin"><span class="cabin-mark" aria-hidden="true">🔒</span><div><div class="cabin-room">천문대 · 별지기할매</div><h3>2027 하늘 바람 8장</h3><p>올해 바람과 달마다의 비행 일지</p></div><a class="cabin-link" href="room-observatory.html">객실 보기 →</a></li>
+        <li class="cabin"><span class="cabin-mark" aria-hidden="true">🔒</span><div><div class="cabin-room">기관실 · 금빛도령</div><h3>일과 돈 10장</h3><p>일하는 방식과 돈의 결</p></div><a class="cabin-link" href="room-engine.html">객실 보기 →</a></li>
+        <li class="cabin"><span class="cabin-mark" aria-hidden="true">🔒</span><div><div class="cabin-room">바람객실 · 연풍선녀</div><h3>궁합 10장</h3><p>두 사람의 돛이 서로를 채우는 법</p></div><a class="cabin-link" href="room-wind.html">객실 보기 →</a></li>
+      </ul>
+    </div>
+  </section>
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="terms.html">이용약관</a>
+      <a href="privacy.html">개인정보 처리방침</a>
+      <a href="refund.html">환불 규정</a>
+      <a href="faq.html">자주 묻는 질문</a>
+    </div>
+    <div class="biz">
+      <span>상호 주식회사 아비투센트 | 대표 박하나 | 사업자등록번호 792-86-04055 <a href="https://www.ftc.go.kr/bizCommPop.do">사업자정보 확인</a></span>
+      <span>통신판매업 신고 <span class="blank">[신고 진행 중]</span> | 주소 서울특별시 강남구 학동로33길 5, 4층(논현동, 상문빌딩)</span>
+      <span>고객센터 <span class="blank">[고객센터 이메일]</span> · <span class="blank">[고객센터 전화]</span> (<span class="blank">[응답 시간]</span>) | 개인정보 보호책임자 <span class="blank">[개인정보 보호책임자]</span></span>
+      <span>호스팅 제공 Vercel Inc.</span>
+    </div>
+    <p class="ai-note">신비사주 리포트는 명리학 표준 규칙으로 해석을 정하고, 생성형 AI가 문장을 쓴 뒤 자동 품질 심사를 거쳐 전달됩니다. 등장하는 도사들은 신비사주가 만든 AI 가상 캐릭터이며, 실제 인물이나 역술가가 아닙니다. 리포트는 자기 이해와 생활의 참고를 돕는 자료이며 의료·법률·세무·재무·투자·심리 상담을 대신하지 않습니다.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script src="assets/free-ticket.js"></script>
+<script src="assets/free.js"></script>
+</body>
+</html>

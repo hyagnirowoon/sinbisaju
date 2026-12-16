@@ -8,3 +8,6 @@ cases.json
 clients/
 private/
 __pycache__/
+
+# 리포트 출력물 (고객 호칭이 들어갈 수 있음)
+out/

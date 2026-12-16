@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>탑승 수속 · 별지기할매</title>
+<meta name="description" content="탑승 수속">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="preview-bar">미리보기 · 비공개 · 결제와 정보 저장은 아직 열리지 않았어요</div>
+<header class="wrap site-head">
+  <a class="brand" href="index.html"><span class="brand-ko">신비사주</span><span class="brand-en">SINBISAJU</span></a>
+  <nav class="site-nav" aria-label="주 메뉴">
+    <a href="index.html#cabins">객실</a>
+    <a href="free.html">무료 승선권</a>
+    <a href="faq.html">자주 묻는 질문</a>
+  </nav>
+</header>
+<main>
+
+<article class="narrow">
+  <header class="room-head">
+    <div class="cabin-room">탑승 수속 · 천문대</div>
+    <h1>별지기할매의 2027 정미년 하늘 바람 브리핑</h1>
+  </header>
+  <form class="form" id="order-form" novalidate>
+    
+<fieldset>
+  <legend>나의 승선 정보</legend>
+  <div class="field"><label for="name">리포트에서 부를 이름 또는 호칭</label><input type="text" id="name" name="name" required autocomplete="nickname"></div>
+  <div class="field"><label for="birth-date">생년월일</label><input type="date" id="birth-date" name="date" required min="1920-01-01" max="2026-12-31"></div>
+  <div class="field"><span class="label">달력</span><div class="row"><label><input type="radio" name="cal" id="cal-solar" value="solar" checked> 양력</label><label><input type="radio" name="cal" id="cal-lunar" value="lunar"> 음력</label><label><input type="radio" name="cal" id="cal-leap" value="leap"> 음력(윤달)</label></div></div>
+  <div class="field"><label for="time">태어난 시간</label><div class="row"><input type="time" id="time" name="time"><label><input type="checkbox" id="time-unknown" data-unknown-time="time"> 모름</label></div><span class="hint">모르면 '모름'을 고르세요. 태어난 시간을 뺀 여섯 글자로 풀이해요.</span></div>
+  <div class="field"><label for="place">태어난 지역</label><input type="text" id="place" name="place" placeholder="예: 서울, 부산" required></div>
+  <div class="field"><span class="label">성별</span><div class="row"><label><input type="radio" name="sex" id="sex-f" value="f" required> 여성</label><label><input type="radio" name="sex" id="sex-m" value="m"> 남성</label></div></div>
+</fieldset>
+    
+    <fieldset>
+      <legend>리포트 받을 곳</legend>
+      <div class="field"><label for="email">이메일</label><input type="email" id="email" name="email" required autocomplete="email"><span class="hint">열람 링크와 PDF를 이 주소로 보내 드려요.</span></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>상품 정보</legend>
+      <dl class="spec">
+        <dt>상품</dt><dd>신비사주 · 별지기할매 「2027 정미년 하늘 바람 브리핑」</dd>
+        <dt>가격</dt><dd><strong data-price>9,900원</strong> (부가세 포함) <span data-launch-only>· 런칭가는 2027년 2월 3일(입춘 전날) 23:59에 끝나고, 2월 4일(입춘) 0시부터 19,900원</span></dd>
+        <dt>제공 방식</dt><dd>결제 확인 후 24시간 안에 이메일로 열람 링크를 보내 드려요. 웹에서 열람하고 PDF로 저장할 수 있으며, 링크는 <span class="blank">[1년]</span>간 유효해요.</dd>
+      </dl>
+    </fieldset>
+
+    <p class="withdraw">이 리포트는 디지털 콘텐츠입니다. 열람을 시작하면 단순 변심으로는 환불되지 않습니다. 결제 전에 <a href="free.html">무료 승선권</a>으로 미리 확인해 보세요. 열람 전에는 결제일부터 7일 안에 전액 환불됩니다.</p>
+
+    <div class="checks">
+      <button type="button" class="btn btn-ghost" id="agree-required">필수 항목 모두 동의</button>
+      <label><input type="checkbox" id="agree-terms" data-required-agree> <span>[필수] <a href="terms.html">이용약관</a>에 동의합니다</span></label>
+      <label><input type="checkbox" id="agree-privacy" data-required-agree> <span>[필수] 개인정보 수집·이용에 동의합니다 — 항목: 이메일, 호칭, 성별, 생년월일과 시간 · 목적: 리포트 생성과 발송, 결제·환불 · 보유: 열람 기간이 끝나거나 삭제 요청 시까지 (<a href="privacy.html">자세히</a>)</span></label>
+      <label><input type="checkbox" id="agree-digital" data-required-agree> <span>[필수] 디지털 콘텐츠는 열람 후 단순 변심 환불이 제한되는 것을 확인했습니다</span></label>
+      <label><input type="checkbox" id="agree-age" data-required-agree> <span>[필수] 만 14세 이상입니다</span></label>
+      <label><input type="checkbox" id="agree-marketing"> <span>[선택] 새 리포트 소식, 절기마다 오는 항해일지, 생일 달·입춘 알림을 이메일로 받겠습니다</span></label>
+      <p class="error" id="age-error" hidden>만 14세 미만은 이용할 수 없어요. 생년월일을 확인해 주세요.</p>
+    </div>
+
+    <div class="small-print">
+      <p>미성년자가 법정대리인의 동의 없이 결제한 경우, 본인 또는 법정대리인이 계약을 취소할 수 있습니다.</p>
+      <p>리포트 생성을 위해 명식 계산 결과가 미국의 AI 서비스(Anthropic)로 전달됩니다. 이름·이메일·결제 정보는 보내지 않습니다. 자세한 내용은 <a href="privacy.html">개인정보 처리방침</a> 제6조에 있습니다.</p>
+    </div>
+
+    <div class="pay-box">
+      <button type="submit" class="btn btn-primary" id="pay-btn" disabled><span data-price>9,900원</span>&nbsp;결제하고 리포트 받기</button>
+      <p class="hint">결제 연동 준비 중이에요. 환불·문의는 <a href="refund.html">환불 규정</a>에서 바로 확인할 수 있어요.</p>
+      <p class="status-msg" id="order-msg" role="status" hidden></p>
+    </div>
+  </form>
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="terms.html">이용약관</a>
+      <a href="privacy.html">개인정보 처리방침</a>
+      <a href="refund.html">환불 규정</a>
+      <a href="faq.html">자주 묻는 질문</a>
+    </div>
+    <div class="biz">
+      <span>상호 주식회사 아비투센트 | 대표 박하나 | 사업자등록번호 792-86-04055 <a href="https://www.ftc.go.kr/bizCommPop.do">사업자정보 확인</a></span>
+      <span>통신판매업 신고 <span class="blank">[신고 진행 중]</span> | 주소 서울특별시 강남구 학동로33길 5, 4층(논현동, 상문빌딩)</span>
+      <span>고객센터 <span class="blank">[고객센터 이메일]</span> · <span class="blank">[고객센터 전화]</span> (<span class="blank">[응답 시간]</span>) | 개인정보 보호책임자 <span class="blank">[개인정보 보호책임자]</span></span>
+      <span>호스팅 제공 Vercel Inc.</span>
+    </div>
+    <p class="ai-note">신비사주 리포트는 명리학 표준 규칙으로 해석을 정하고, 생성형 AI가 문장을 쓴 뒤 자동 품질 심사를 거쳐 전달됩니다. 등장하는 도사들은 신비사주가 만든 AI 가상 캐릭터이며, 실제 인물이나 역술가가 아닙니다. 리포트는 자기 이해와 생활의 참고를 돕는 자료이며 의료·법률·세무·재무·투자·심리 상담을 대신하지 않습니다.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
